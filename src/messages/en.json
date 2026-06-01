@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "title": "Stimme – Professional Voice Actor",
+    "description": "Professional voice-over services for film, advertising, audiobooks and e-learning. Voices that move."
+  },
+  "nav": {
+    "about": "About",
+    "demos": "Demo Reels",
+    "services": "Services",
+    "testimonials": "Testimonials",
+    "contact": "Contact"
+  },
+  "hero": {
+    "tagline": "A voice\nthat moves.",
+    "subtitle": "Professional voice-over for film, advertising, audiobooks and e-learning.",
+    "cta": "Get in touch",
+    "scrollDown": "Discover more"
+  },
+  "about": {
+    "title": "About Me",
+    "bio1": "With over ten years of experience as a professional voice actor, I have developed a distinctive voice that brings characters to life and gives brands an authentic personality.",
+    "bio2": "From emotional audiobook productions to high-profile advertising campaigns and e-learning formats – I bring every project to life with passion and technical precision.",
+    "bio3": "My professional home studio with acoustic treatment and state-of-the-art recording technology enables fast delivery times and the highest audio quality – for any production scale.",
+    "stat1Value": "10+",
+    "stat1Label": "Years Experience",
+    "stat2Value": "500+",
+    "stat2Label": "Projects",
+    "stat3Value": "120+",
+    "stat3Label": "Clients"
+  },
+  "demos": {
+    "title": "Demo Reels",
+    "subtitle": "Listen to my work samples and find the right voice for your project."
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "From the first recording to the finished product – professional, precise and on time.",
+    "genresTitle": "Genres & Formats",
+    "languagesTitle": "Languages",
+    "genres": {
+      "advertising": {
+        "name": "Advertising & Commercial",
+        "description": "Radio spots, TV commercials, online campaigns"
+      },
+      "audiobook": {
+        "name": "Audiobooks & Narration",
+        "description": "Non-fiction, novels, podcasts, documentaries"
+      },
+      "elearning": {
+        "name": "E-Learning & Corporate",
+        "description": "Training videos, explainer videos, presentations"
+      },
+      "dubbing": {
+        "name": "Dubbing & Sync",
+        "description": "Film dubbing, documentaries, series"
+      },
+      "trailer": {
+        "name": "Trailers & Promos",
+        "description": "Movie trailers, game announcements, event promos"
+      },
+      "character": {
+        "name": "Character Voices",
+        "description": "Animation series, video games, audio dramas"
+      }
+    },
+    "languages": {
+      "german": {
+        "name": "German",
+        "description": "Native speaker · Dialects on request"
+      },
+      "english": {
+        "name": "English",
+        "description": "Fluent · British & American accent"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Testimonials",
+    "subtitle": "What my clients say about working together."
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Ready for your next project? I look forward to your enquiry and will get back to you within 24 hours.",
+    "name": "Full Name",
+    "namePlaceholder": "Jane Smith",
+    "email": "Email Address",
+    "emailPlaceholder": "jane@company.com",
+    "company": "Company",
+    "companyPlaceholder": "Optional",
+    "projectType": "Project Type",
+    "projectTypePlaceholder": "Please select ...",
+    "message": "Your Message",
+    "messagePlaceholder": "Describe your project, the desired scope and your timeline ...",
+    "gdprConsent": "I have read the Privacy Policy and agree to the processing of my data for the purpose of handling my request.",
+    "submit": "Send Request",
+    "submitting": "Sending ...",
+    "successTitle": "Message sent!",
+    "successMessage": "Thank you for your request. I will get back to you within 24 hours.",
+    "errorTitle": "Sending failed",
+    "errorMessage": "An error occurred while sending. Please try again or send me an email directly.",
+    "projectTypes": {
+      "advertising": "Advertising / Commercial",
+      "audiobook": "Audiobook / Narration",
+      "elearning": "E-Learning / Corporate",
+      "dubbing": "Dubbing / Sync",
+      "trailer": "Trailer / Promo",
+      "character": "Character Voices",
+      "other": "Other"
+    }
+  },
+  "legal": {
+    "backToHome": "Back to home",
+    "germanOnlyNotice": "This page is required by German law (Impressumspflicht) and is only available in German."
+  },
+  "footer": {
+    "tagline": "A voice that moves.",
+    "rights": "All rights reserved.",
+    "imprint": "Imprint",
+    "privacy": "Privacy Policy"
+  }
+}
