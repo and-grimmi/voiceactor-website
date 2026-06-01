@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Deep warm anthracite background */
+    --background: 44 7% 8%;
+    --foreground: 38 25% 91%;
+
+    /* Card / elevated surface */
+    --card: 44 7% 11%;
+    --card-foreground: 38 25% 91%;
+
+    /* Gold accent */
+    --primary: 44 55% 54%;
+    --primary-foreground: 44 7% 8%;
+
+    /* Subtle muted surfaces */
+    --muted: 44 6% 16%;
+    --muted-foreground: 38 10% 58%;
+
+    /* Accent = Gold */
+    --accent: 44 55% 54%;
+    --accent-foreground: 44 7% 8%;
+
+    /* Borders */
+    --border: 44 6% 19%;
+    --input: 44 6% 19%;
+    --ring: 44 55% 54%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border box-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display;
+  }
+
+  ::selection {
+    background-color: hsl(44 55% 54% / 0.3);
+    color: hsl(var(--foreground));
+  }
+
+  ::-webkit-scrollbar {
+    width: 5px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--background));
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: hsl(44 55% 54% / 0.35);
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(44 55% 54% / 0.6);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .gold-line {
+    @apply block w-12 h-px bg-accent mb-6;
+  }
+
+  .section-padding {
+    @apply py-24 lg:py-32;
+  }
+
+  .container-narrow {
+    @apply max-w-5xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}

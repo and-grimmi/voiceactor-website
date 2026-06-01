@@ -1,0 +1,32 @@
+[
+  {
+    "id": "demo-advertising",
+    "titleDe": "Werbung & Kommerz",
+    "titleEn": "Advertising & Commercial",
+    "descriptionDe": "Radiospots, TV-Kampagnen und Online-Werbung",
+    "descriptionEn": "Radio spots, TV campaigns and online advertising",
+    "file": "/videos/demo-advertising.mp4",
+    "poster": "/images/demo-poster-advertising.jpg",
+    "duration": "2:30"
+  },
+  {
+    "id": "demo-narration",
+    "titleDe": "Hörbuch & Narration",
+    "titleEn": "Audiobook & Narration",
+    "descriptionDe": "Sachbücher, Romane und Dokumentationen",
+    "descriptionEn": "Non-fiction, novels and documentaries",
+    "file": "/videos/demo-narration.mp4",
+    "poster": "/images/demo-poster-narration.jpg",
+    "duration": "3:15"
+  },
+  {
+    "id": "demo-characters",
+    "titleDe": "Charakterrollen",
+    "titleEn": "Character Voices",
+    "descriptionDe": "Animationsserien, Videospiele und Hörspiele",
+    "descriptionEn": "Animation series, video games and audio dramas",
+    "file": "/videos/demo-characters.mp4",
+    "poster": "/images/demo-poster-characters.jpg",
+    "duration": "2:45"
+  }
+]

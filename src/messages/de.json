@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "title": "Stimme – Professionelle Sprecherin",
+    "description": "Professionelle Synchron- und Vertonungsleistungen für Film, Werbung, Hörbücher und E-Learning. Erleben Sie Stimmen, die bewegen."
+  },
+  "nav": {
+    "about": "Über mich",
+    "demos": "Demo Reels",
+    "services": "Leistungen",
+    "testimonials": "Referenzen",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "tagline": "Stimme,\ndie bewegt.",
+    "subtitle": "Professionelle Vertonung für Film, Werbung, Hörbücher und E-Learning.",
+    "cta": "Jetzt anfragen",
+    "scrollDown": "Mehr entdecken"
+  },
+  "about": {
+    "title": "Über mich",
+    "bio1": "Mit über zehn Jahren Erfahrung als professionelle Sprecherin habe ich eine unverwechselbare Stimme entwickelt, die Charaktere zum Leben erweckt und Marken eine authentische Persönlichkeit verleiht.",
+    "bio2": "Von emotionalen Hörbuchproduktionen über hochkarätige Werbekampagnen bis hin zu E-Learning-Formaten – ich bringe jedes Projekt mit Leidenschaft und technischer Präzision zum Klingen.",
+    "bio3": "Mein professionelles Heimstudio mit akustischer Dämpfung und modernster Aufnahmetechnik ermöglicht schnelle Lieferzeiten und höchste Audioqualität – für jeden Produktionsmaßstab.",
+    "stat1Value": "10+",
+    "stat1Label": "Jahre Erfahrung",
+    "stat2Value": "500+",
+    "stat2Label": "Projekte",
+    "stat3Value": "120+",
+    "stat3Label": "Kunden"
+  },
+  "demos": {
+    "title": "Demo Reels",
+    "subtitle": "Hören Sie sich meine Arbeitsproben an und finden Sie die passende Stimme für Ihr Projekt."
+  },
+  "services": {
+    "title": "Leistungen",
+    "subtitle": "Von der ersten Aufnahme bis zum fertigen Produkt – professionell, präzise und termingerecht.",
+    "genresTitle": "Genres & Formate",
+    "languagesTitle": "Sprachen",
+    "genres": {
+      "advertising": {
+        "name": "Werbung & Kommerz",
+        "description": "Radiospots, TV-Werbung, Online-Kampagnen"
+      },
+      "audiobook": {
+        "name": "Hörbücher & Narration",
+        "description": "Sachbücher, Romane, Podcasts, Dokumentationen"
+      },
+      "elearning": {
+        "name": "E-Learning & Corporate",
+        "description": "Schulungsvideos, Erklärvideos, Präsentationen"
+      },
+      "dubbing": {
+        "name": "Synchronisation",
+        "description": "Filmvertonungen, Dokumentationen, Serien"
+      },
+      "trailer": {
+        "name": "Trailer & Promo",
+        "description": "Filmtrailer, Spielankündigungen, Eventpromo"
+      },
+      "character": {
+        "name": "Charakterrollen",
+        "description": "Animationsserien, Videospiele, Hörspiele"
+      }
+    },
+    "languages": {
+      "german": {
+        "name": "Deutsch",
+        "description": "Muttersprache · Alle Dialekte auf Anfrage"
+      },
+      "english": {
+        "name": "Englisch",
+        "description": "Fließend · Britischer & Amerikanischer Akzent"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Referenzen",
+    "subtitle": "Was meine Kunden über die Zusammenarbeit sagen."
+  },
+  "contact": {
+    "title": "Kontakt",
+    "subtitle": "Bereit für Ihr nächstes Projekt? Ich freue mich auf Ihre Anfrage und melde mich innerhalb von 24 Stunden.",
+    "name": "Vollständiger Name",
+    "namePlaceholder": "Max Mustermann",
+    "email": "E-Mail-Adresse",
+    "emailPlaceholder": "max@unternehmen.de",
+    "company": "Unternehmen",
+    "companyPlaceholder": "Optional",
+    "projectType": "Projektart",
+    "projectTypePlaceholder": "Bitte wählen ...",
+    "message": "Ihre Nachricht",
+    "messagePlaceholder": "Beschreiben Sie Ihr Projekt, den gewünschten Umfang und Ihren Zeitplan ...",
+    "gdprConsent": "Ich habe die Datenschutzerklärung gelesen und stimme der Verarbeitung meiner Daten zur Bearbeitung meiner Anfrage zu.",
+    "submit": "Anfrage senden",
+    "submitting": "Wird gesendet ...",
+    "successTitle": "Nachricht gesendet!",
+    "successMessage": "Vielen Dank für Ihre Anfrage. Ich melde mich innerhalb von 24 Stunden bei Ihnen.",
+    "errorTitle": "Fehler beim Senden",
+    "errorMessage": "Beim Senden ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut oder schreiben Sie mir direkt eine E-Mail.",
+    "projectTypes": {
+      "advertising": "Werbung / Kommerz",
+      "audiobook": "Hörbuch / Narration",
+      "elearning": "E-Learning / Corporate",
+      "dubbing": "Synchronisation",
+      "trailer": "Trailer / Promo",
+      "character": "Charakterrollen",
+      "other": "Sonstiges"
+    }
+  },
+  "legal": {
+    "backToHome": "Zurück zur Startseite",
+    "germanOnlyNotice": ""
+  },
+  "footer": {
+    "tagline": "Stimme, die bewegt.",
+    "rights": "Alle Rechte vorbehalten.",
+    "imprint": "Impressum",
+    "privacy": "Datenschutz"
+  }
+}
